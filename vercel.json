@@ -1,0 +1,42 @@
+{
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/index.html",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/residential",
+   "destination": "/residential-painting",
+   "permanent": true
+  },
+  {
+   "source": "/residential.html",
+   "destination": "/residential-painting",
+   "permanent": true
+  },
+  {
+   "source": "/commercial",
+   "destination": "/commercial-painting",
+   "permanent": true
+  },
+  {
+   "source": "/commercial.html",
+   "destination": "/commercial-painting",
+   "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/assets/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  }
+ ]
+}

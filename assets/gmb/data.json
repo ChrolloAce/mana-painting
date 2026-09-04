@@ -1,0 +1,29 @@
+{
+  "reviews": [
+    {
+      "name": "Johan Flores",
+      "text": "I'm so happy I decided to hire Mana Painting to paint the interior of my new home! They did a great job, they worked deligently and efficiently which was a plus because they finished the job sooner than expected and still the work was done with quality and precision. All I can say is thank you Mana Painting!",
+      "when": "5 months ago",
+      "stars": 5,
+      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVc9Rgl7zcZvNZJ78_adi3aebdwexvlZd0FsuNVti_IjR2r-ZD34Q=w36-h36-p-rp-mo-br100",
+      "avatarFile": "assets/gmb/avatar-1.jpg"
+    },
+    {
+      "name": "Jordan Alfasa",
+      "text": "Gave them a call pretty last minute and the next morning they were there prepared. Only took them a few hours (granted I didn't have a lot of work), but pricing was excellent and Bruno and Penelope were very easy to speak with. 10/10 would recommend again.",
+      "when": "5 months ago",
+      "stars": 5,
+      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWMvyyi1tYk-2UN5jnSTZzkZbGhjqOVmnpYpQaC5OsZmOiuhJZa=w36-h36-p-rp-mo-br100",
+      "avatarFile": "assets/gmb/avatar-2.jpg"
+    },
+    {
+      "name": "Lysette Gonzalez",
+      "text": "Bruno and his team did an outstanding job painting my dental office. They were extremely professional and highly detail-oriented throughout the entire process.\n\nI chose their overnight service, which allowed me to continue normal operations without interrupting patient care or office hours…something I truly appreciated.\n\nOnce the project was completed, they left everything spotless, clean, and perfectly organized. The quality of the work and their level of professionalism exceeded my expectations.\n\nI highly recommend Bruno and his team for any commercial painting needs.",
+      "when": "4 months ago",
+      "stars": 5,
+      "avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWyvOBWuBMtxRY0Dk8sXrcmCBMuwv5oCVZ9bQfBcm8khw20_Es=w36-h36-p-rp-mo-br100",
+      "avatarFile": "assets/gmb/avatar-3.jpg"
+    }
+  ],
+  "photos": []
+}
