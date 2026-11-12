@@ -57,7 +57,7 @@ img{max-width:100%;display:block}
 /* ---- Nav (cyan bar like theirs) ---- */
 header.nav{position:sticky;top:0;z-index:100;background:linear-gradient(180deg,#2ad9ff,var(--brand));box-shadow:0 6px 22px -12px rgba(29,38,45,.5);transition:padding .25s}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
-.logo img{height:60px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.12))}
+.logo img{height:74px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.12))}
 .navlinks{display:flex;align-items:center;gap:30px}
 .navlinks a{font-family:var(--head);font-weight:700;font-size:.98rem;text-transform:uppercase;letter-spacing:.02em;color:#06323f;position:relative;padding:6px 0;transition:color .2s}
 .navlinks a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:3px;background:#fff;border-radius:3px;transition:width .25s}
@@ -242,7 +242,7 @@ footer{background:#7d7d7d;color:#fff;padding:78px 0 0}
 .newsletter button{align-self:flex-start;background:linear-gradient(180deg,#2ddcff,var(--brand));color:#fff;border:none;padding:12px 32px;border-radius:4px;font-family:var(--head);font-weight:800;cursor:pointer;transition:transform .25s;box-shadow:0 10px 24px -12px rgba(0,0,0,.3)}
 .newsletter button:hover{transform:translateY(-2px)}
 .fbrand .logo-chip{display:inline-block;margin-bottom:22px}
-.fbrand .logo-chip img{height:110px}
+.fbrand .logo-chip img{height:150px}
 .fbrand p{font-size:.98rem;color:#fff;max-width:340px;line-height:1.9}
 footer h5{color:var(--brand);font-family:var(--head);font-size:1.25rem;font-weight:800;text-transform:none;letter-spacing:.01em;margin-bottom:22px}
 footer ul{list-style:none;display:flex;flex-direction:column;gap:15px}
@@ -286,7 +286,7 @@ footer ul a{color:#fff;font-size:.98rem;text-decoration:underline;text-underline
   .fgrid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){
-  .nav .wrap{height:74px}.logo img{height:48px}.topbar{display:none}
+  .nav .wrap{height:74px}.logo img{height:64px}.topbar{display:none}
   .mob{inset:74px 0 0}
   .reviews .wrap{grid-template-columns:1fr 1fr;gap:14px;padding-top:30px;padding-bottom:30px}
   .rev{flex-direction:column;text-align:center;gap:9px;padding:16px 8px;border:none!important;justify-content:center}
